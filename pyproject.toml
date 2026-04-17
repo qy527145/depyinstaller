@@ -1,6 +1,6 @@
 [project]
 name = "depyinstaller"
-version = "0.1.0"
+version = "0.1.1"
 description = "Extract PyInstaller-packed executables to .pyc files"
 readme = "README.md"
 authors = [

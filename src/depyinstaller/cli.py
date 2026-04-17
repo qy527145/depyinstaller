@@ -17,13 +17,17 @@ def main():
     )
     parser.add_argument(
         "-n", "--output",
-        required=True,
-        help="output directory name for extracted files",
+        default=None,
+        help="output directory name (default: <exe_name>_output)",
     )
     args = parser.parse_args()
 
     exe_path = args.file
-    output_dir = args.output
+    if args.output is not None:
+        output_dir = args.output
+    else:
+        base = os.path.splitext(os.path.basename(exe_path))[0]
+        output_dir = base + "_output"
 
     if not os.path.isfile(exe_path):
         print("[!] Error: file not found: {0}".format(exe_path))
