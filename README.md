@@ -17,6 +17,7 @@ pip install depyinstaller
 
 ```bash
 python -m depyinstaller -F <exe_file> -n <output_dir>
+fd "\.pyc$" -x uvx -p 3.14 uncompyle6 -o {//} {}
 ```
 
 ### Example
